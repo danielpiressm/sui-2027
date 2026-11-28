@@ -36,6 +36,21 @@ const organizerGroups = [
       },
    ],
   },
+	{
+    role: "Posters and Demo Chairs",
+    people: [
+      {
+        name: "Brian Ravenet",
+        institution: "Université Paris-Saclay, France",
+        photo: "/organizers/brian.jpg",
+      },
+	  {
+        name: "Francisco Ortega",
+        institution: "Colorado State University, USA",
+        photo: "/organizers/francisco.jpeg",
+      },
+   ],
+  },
 ];
 
 export default function Organizers() {
